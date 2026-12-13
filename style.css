@@ -102,3 +102,67 @@ header {
     font-weight: 700;
     margin-bottom: 30px;
 }
+
+.section-title {
+    color: #D94230;
+    font-weight: bold;
+    font-size: 57px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.popular-card {
+    margin: 60px auto;
+    box-shadow: 2px 2px 20px gray;
+    width: 400px;
+    border-radius: 15px;
+
+}
+
+.popular-card-img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.popular-card-title {
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+    color: white;
+    border-radius:0 0 15px 15px;
+}
+
+.popular-content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+}
+
+.gradient1 {
+    background-image: linear-gradient(#302430, #875A6F);
+}
+
+.gradient2 {
+    background-image: linear-gradient(#510E09, #C63B40);
+}
+
+.gradient3 {
+    background-image: linear-gradient(#FC6986, #FEC809);
+}
+
+.gradient4 {
+    background-image: linear-gradient(#E85C97, #14B0DA);
+}
+
+.gradient5 {
+    background-image: linear-gradient(#8E0D06, #0F0201);
+}
+
+.gradient6 {
+    background-image: linear-gradient(#6CC7CA, #E03A3A);
+}
