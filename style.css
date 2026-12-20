@@ -116,7 +116,6 @@ header {
     box-shadow: 2px 2px 20px gray;
     width: 30%;
     border-radius: 15px;
-
 }
 
 .popular-card-img {
@@ -204,4 +203,31 @@ header {
     padding: 25px;
     box-shadow: 2px 2px 20px gray;
     line-height: 45px;
+}
+
+#form {
+    display: flex;
+    flex-direction: row;
+}
+
+.form-left {
+    background-image: url(img/form-left-img.png);
+    height: 93vh;
+    flex: 1;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.form-middle {
+    flex: 2;
+}
+
+.form-right {
+    background-image: url(img/form-right-img.png);
+    height: 93vh;
+    flex: 1;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }
