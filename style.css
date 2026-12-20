@@ -139,7 +139,7 @@ header {
 }
 
 .container {
-    width: 60%;
+    width: 45%;
     margin: auto;
 }
 
@@ -167,14 +167,41 @@ header {
     background-image: linear-gradient(#6CC7CA, #E03A3A);
 }
 
+#advantages {
+
+}
+
+.advantages-container {
+    width: 45%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
 .adv-card-1 {
     background-image: linear-gradient(#74f3a7, #0d7b82);
+    width: 60%;
 }
 
 .adv-card-2 {
     background-image: linear-gradient(#5bb0ff, #3e2992);
+    width: 100%;
 }
 
 .adv-card-3 {
     background-image: linear-gradient(#ffdc83, #e7653d);
+    width: 50%;
+    align-self: flex-end;
+    text-align: right;
+}
+
+.advantages-card {
+    font-size: 30px;
+    color: white;
+    border-radius: 15px;
+    margin-top: 35px;
+    margin-bottom: 25px;
+    padding: 25px;
+    box-shadow: 2px 2px 20px gray;
+    line-height: 45px;
 }
