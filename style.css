@@ -253,12 +253,28 @@ form {
 label {
     color: black;
     font-weight: 450;
+    margin-top: 60px;
+    font-size: 25px;
+    margin-bottom: 10px;
 }
 
 input {
     border: none;
-    padding: 10px;
+    padding: 30px;
     border-radius: 10px;
-    font-size: 20px;
+    font-size: 25px;
     text-decoration: none;
 }
+
+input::placeholder {
+    color: #909090;
+}
+
+.form-btn {
+    border: none;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+    margin-top: 100px;
+}
+
